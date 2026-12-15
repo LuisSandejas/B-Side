@@ -1,6 +1,6 @@
 /* B-SIDE service worker: repeat visits load instantly and the game keeps working offline.
    - Pages: network first, so players always get the newest deploy when online; the cached copy when offline.
-   - Everything under /aspadas/ (the card game that shares this site) is left to the network.
+   - Everything under /aspadas/ and /redbird/ (the card games that share this site) is left to the network.
    - Fonts, icons, images and data/songs.json: answered from the cache and refreshed in the background
      (stale-while-revalidate), so they never block a load twice.
    - Requests to other origins (the Supabase API) are left alone.
@@ -25,8 +25,8 @@ self.addEventListener('fetch', (e) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin || url.pathname === '/sw.js') return;
-  // Aspadas, the other game on this site, keeps its own counsel: straight to the network.
-  if (url.pathname.startsWith('/aspadas/')) return;
+  // Aspadas and Red Bird Diaries, the other games on this site, go straight to the network.
+  if (url.pathname.startsWith('/aspadas/') || url.pathname.startsWith('/redbird/')) return;
 
   if (req.mode === 'navigate') {
     e.respondWith(

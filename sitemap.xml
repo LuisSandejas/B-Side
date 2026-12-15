@@ -12,4 +12,8 @@
     <loc>https://b-side-murex.vercel.app/aspadas/</loc>
     <changefreq>weekly</changefreq>
   </url>
+  <url>
+    <loc>https://b-side-murex.vercel.app/redbird/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
 </urlset>

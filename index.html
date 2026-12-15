@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0c0a0b">
-<title>Night Market · Aspadas and B-SIDE</title>
-<meta name="description" content="Night Market: two games under one lantern. Aspadas, a strategy card game of the old islands, and B-SIDE, a song naming duel against an alien who only knows chart hits.">
+<title>Night Market · Aspadas, Red Bird Diaries and B-SIDE</title>
+<meta name="description" content="Night Market: three games under one lantern. Aspadas, a strategy card game of the old islands; Red Bird Diaries, a campus card game for friends; and B-SIDE, a song naming duel against an alien who only knows chart hits.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -14,8 +14,8 @@
 <meta name="application-name" content="Night Market">
 <meta name="apple-mobile-web-app-title" content="Night Market">
 <meta property="og:site_name" content="Night Market">
-<meta property="og:title" content="Night Market · Aspadas and B-SIDE">
-<meta property="og:description" content="Two games under one lantern: a strategy card game of the old islands, and a song naming duel against an alien.">
+<meta property="og:title" content="Night Market · Aspadas, Red Bird Diaries and B-SIDE">
+<meta property="og:description" content="Three games under one lantern: a strategy card game of the old islands, a campus card game for friends, and a song naming duel against an alien.">
 <link rel="preload" href="/assets/portal/uncial.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/pixelify-sans.woff2" as="font" type="font/woff2" crossorigin>
 <script>
@@ -29,6 +29,7 @@
   @font-face { font-family: "Uncial Antiqua"; src: url("/assets/portal/uncial.woff2") format("woff2"); font-display: swap; }
   @font-face { font-family: "IM Fell English"; font-style: italic; src: url("/assets/portal/fell-italic.woff2") format("woff2"); font-display: swap; }
   @font-face { font-family: "IM Fell English SC"; src: url("/assets/portal/fell-sc.woff2") format("woff2"); font-display: swap; }
+  @font-face { font-family: "Lilita One"; src: url("/assets/portal/lilita.woff2") format("woff2"); font-display: swap; }
   @font-face { font-family: "Pixelify Sans"; src: url("/assets/fonts/pixelify-sans.woff2") format("woff2"); font-display: swap; }
   @font-face { font-family: "Chakra Petch"; font-weight: 400; src: url("/assets/fonts/chakra-petch-400.woff2") format("woff2"); font-display: swap; }
   @font-face { font-family: "Chakra Petch"; font-weight: 600; src: url("/assets/fonts/chakra-petch-600.woff2") format("woff2"); font-display: swap; }
@@ -38,7 +39,7 @@
   body { color: #f2e8d2; -webkit-font-smoothing: antialiased; }
   .split { position: fixed; inset: 0; display: flex; }
   .door {
-    position: relative; flex: 1 1 50%; display: grid; place-items: center; overflow: hidden; text-decoration: none; color: inherit;
+    position: relative; flex: 1 1 33.3%; display: grid; place-items: center; overflow: hidden; text-decoration: none; color: inherit;
     transition: flex-grow .9s cubic-bezier(.22,1,.36,1), filter .6s;
   }
   .split:hover .door { flex-grow: .8; filter: brightness(.7) saturate(.8); }
@@ -52,7 +53,7 @@
   .left .veil { position: absolute; inset: 0; background:
       radial-gradient(ellipse 70% 60% at 50% 48%, rgba(255,196,120,.16), transparent 70%),
       radial-gradient(ellipse at 50% 50%, rgba(16,9,4,.25) 35%, rgba(12,7,3,.9) 100%); }
-  .left .word { font: 400 clamp(52px, 8vw, 112px)/1 "Uncial Antiqua", Georgia, serif; letter-spacing: .01em;
+  .left .word { font: 400 clamp(44px, 5.4vw, 96px)/1 "Uncial Antiqua", Georgia, serif; letter-spacing: .01em;
       background: linear-gradient(176deg, #fff2c4 0%, #f2d07a 26%, #b88a2e 52%, #f0cf7f 70%, #9c6c1f 100%);
       -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 2px 0 rgba(40,22,6,.9)) drop-shadow(0 10px 28px rgba(0,0,0,.7)); }
   .left .sub { font: italic 400 clamp(16px, 1.7vw, 21px)/1.4 "IM Fell English", Georgia, serif; color: #f0e0bc; text-shadow: 0 2px 10px #000; }
@@ -64,11 +65,29 @@
   .right .art { background-image: url("/assets/og.png"); image-rendering: pixelated; filter: brightness(.62) saturate(1.1); }
   .right .veil { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 50%, rgba(18,20,28,.15) 30%, rgba(10,11,18,.92) 100%),
       linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px); background-size: auto, 100% 4px; }
-  .right .word { font: 400 clamp(56px, 8.5vw, 120px)/1 "Pixelify Sans", "Trebuchet MS", sans-serif; letter-spacing: .04em; color: #ece8df; text-shadow: 4px 4px 0 #6a2b3a, 8px 8px 0 #2a1c2c; }
+  .right .word { font: 400 clamp(46px, 5.8vw, 104px)/1 "Pixelify Sans", "Trebuchet MS", sans-serif; letter-spacing: .04em; color: #ece8df; text-shadow: 4px 4px 0 #6a2b3a, 8px 8px 0 #2a1c2c; }
   .right .word span { color: #ff5a4f; }
   .right .sub { font: 400 clamp(14px, 1.4vw, 18px)/1.4 "Chakra Petch", "Trebuchet MS", sans-serif; color: #c9c6d8; letter-spacing: .02em; }
   .right .enter { font: 600 clamp(13px, 1.1vw, 15px) "Chakra Petch", "Trebuchet MS", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: #1a1408; background: #f2b24c; border: 0; border-radius: 0 !important; box-shadow: 4px 4px 0 #6a3a12; }
   .right:hover .enter { background: #3fe0ff; box-shadow: 4px 4px 0 #1a5a6a; }
+
+  /* Red Bird Diaries: the bay in the afternoon */
+  .mid { background: linear-gradient(#4aa6f2 0%, #9ad7ff 46%, #ffe2a8 58%, #2a8bd8 58.4%, #134d92 100%); }
+  .mid .art { inset: 0; display: grid; place-items: end center; }
+  .mid .art svg { width: min(78%, 360px); margin-bottom: 4%; filter: drop-shadow(0 10px 0 rgba(10,30,60,.35)); transition: transform 1.2s cubic-bezier(.22,1,.36,1); }
+  .mid:hover .art { transform: none; }
+  .mid:hover .art svg { transform: translateY(-10px) rotate(-3deg); }
+  .mid .veil { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 40%, transparent 40%, rgba(10,30,60,.45) 100%); }
+  .mid .inner { margin-bottom: 30vh; }
+  .mid .word { font: 400 clamp(42px, 5.4vw, 88px)/.92 "Lilita One", "Arial Rounded MT Bold", sans-serif; color: #e0262f; -webkit-text-stroke: 3px #1b1b2f; paint-order: stroke fill; text-shadow: 0 6px 0 #1b1b2f; }
+  .mid .word span { display: block; color: #fff; font-size: .78em; letter-spacing: .06em; }
+  .mid .sub { font: 700 clamp(15px, 1.4vw, 18px)/1.4 "Chakra Petch", "Trebuchet MS", sans-serif; color: #10243f; text-shadow: 0 1px 0 rgba(255,255,255,.6); }
+  .mid .tag { color: #10243f; opacity: .8; }
+  .mid .enter { font: 400 clamp(17px, 1.5vw, 20px) "Lilita One", sans-serif; letter-spacing: .04em; color: #fff; background: #e0262f; border: 3px solid #1b1b2f; box-shadow: 0 4px 0 #1b1b2f; border-radius: 14px; }
+  .mid:hover .enter { background: #f6c344; color: #1b1b2f; }
+  .curtain.redbird { background: #123a73; }
+  .curtain.redbird p { font: 400 20px "Lilita One", sans-serif; letter-spacing: .04em; text-transform: none; color: #fff; }
+  .curtain.redbird i { border-top-color: #e0262f; }
 
   .inner { position: relative; z-index: 2; text-align: center; padding: 24px; max-width: 34rem; display: grid; justify-items: center; gap: 14px; }
   .enter { display: inline-block; margin-top: 10px; padding: 11px 28px; border-radius: 999px; transition: background .3s, color .3s, box-shadow .3s; }
@@ -95,7 +114,13 @@
     .split:hover .door, .split .door:hover { flex-grow: 1; filter: none; }
     .inner { gap: 8px; padding: 18px; }
     .enter { margin-top: 4px; }
-    .head { top: auto; bottom: 50%; transform: translateY(50%); background: rgba(12,10,11,.88); padding: 6px 0; font-size: 10px; gap: 8px; }
+    .head { top: 0; background: rgba(12,10,11,.88); padding: 6px 0; font-size: 10px; gap: 8px; }
+    .split { top: 34px; }
+    .mid .inner { margin-bottom: 0; }
+    .mid .art { display: none; }
+    .word { font-size: clamp(40px, 11vw, 64px) !important; }
+    .sub { font-size: 14px !important; }
+    .tag { display: none; }
     .head .mark { width: 20px; height: 20px; }
     .head b { font-size: 17px; }
     .head span { display: none; }
@@ -104,7 +129,7 @@
 </style>
 </head>
 <body>
-<div class="head"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"> <defs> <radialGradient id="nm-glow" cx="50%" cy="47%" r="55%"> <stop offset="0" stop-color="#ffcf6a" stop-opacity=".55"/> <stop offset=".45" stop-color="#e0893a" stop-opacity=".18"/> <stop offset="1" stop-color="#e0893a" stop-opacity="0"/> </radialGradient> <linearGradient id="nm-gold" x1="0" y1="0" x2="0" y2="1"> <stop offset="0" stop-color="#fff0b8"/> <stop offset=".55" stop-color="#f6c457"/> <stop offset="1" stop-color="#d98c2b"/> </linearGradient> <linearGradient id="nm-sky" x1="0" y1="0" x2="0" y2="1"> <stop offset="0" stop-color="#1d1838"/> <stop offset="1" stop-color="#0d0b1a"/> </linearGradient> </defs> <rect width="64" height="64" rx="14" fill="url(#nm-sky)"/> <rect width="64" height="64" rx="14" fill="url(#nm-glow)"/> <path d="M28.5 45 L24 57" stroke="#e0503a" stroke-width="3.6" stroke-linecap="round"/> <path d="M35.5 45 L40 57" stroke="#e0503a" stroke-width="3.6" stroke-linecap="round"/> <circle cx="32" cy="30" r="19.0" fill="none" stroke="url(#nm-gold)" stroke-width="4.2"/> <polygon points="32.00,13.50 36.07,24.39 47.69,24.90 38.59,32.14 41.70,43.35 32.00,36.93 22.30,43.35 25.41,32.14 16.31,24.90 27.93,24.39" fill="url(#nm-gold)" stroke="#8a4b16" stroke-width="0" stroke-linejoin="round"/> <circle cx="32" cy="30" r="3.6" fill="#d8452f"/> </svg><b>Night Market</b><span>two games · choose your door</span></div>
+<div class="head"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"> <defs> <radialGradient id="nm-glow" cx="50%" cy="47%" r="55%"> <stop offset="0" stop-color="#ffcf6a" stop-opacity=".55"/> <stop offset=".45" stop-color="#e0893a" stop-opacity=".18"/> <stop offset="1" stop-color="#e0893a" stop-opacity="0"/> </radialGradient> <linearGradient id="nm-gold" x1="0" y1="0" x2="0" y2="1"> <stop offset="0" stop-color="#fff0b8"/> <stop offset=".55" stop-color="#f6c457"/> <stop offset="1" stop-color="#d98c2b"/> </linearGradient> <linearGradient id="nm-sky" x1="0" y1="0" x2="0" y2="1"> <stop offset="0" stop-color="#1d1838"/> <stop offset="1" stop-color="#0d0b1a"/> </linearGradient> </defs> <rect width="64" height="64" rx="14" fill="url(#nm-sky)"/> <rect width="64" height="64" rx="14" fill="url(#nm-glow)"/> <path d="M28.5 45 L24 57" stroke="#e0503a" stroke-width="3.6" stroke-linecap="round"/> <path d="M35.5 45 L40 57" stroke="#e0503a" stroke-width="3.6" stroke-linecap="round"/> <circle cx="32" cy="30" r="19.0" fill="none" stroke="url(#nm-gold)" stroke-width="4.2"/> <polygon points="32.00,13.50 36.07,24.39 47.69,24.90 38.59,32.14 41.70,43.35 32.00,36.93 22.30,43.35 25.41,32.14 16.31,24.90 27.93,24.39" fill="url(#nm-gold)" stroke="#8a4b16" stroke-width="0" stroke-linejoin="round"/> <circle cx="32" cy="30" r="3.6" fill="#d8452f"/> </svg><b>Night Market</b><span>three games · choose your door</span></div>
 <main class="split">
   <a class="door left" href="/aspadas/" data-game="aspadas" aria-label="Play Aspadas">
     <div class="art"></div><div class="veil"></div>
@@ -113,6 +138,15 @@
       <div class="word">Aspadas</div>
       <div class="sub">A strategy card game of datus, coin and cunning, played upon an old map of the islands.</div>
       <span class="enter">Enter the Tale</span>
+    </div>
+  </a>
+  <a class="door mid" href="/redbird/" data-game="redbird" aria-label="Play Red Bird Diaries">
+    <div class="art"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1b1b2f" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M22 54h20l-2 6H24z" fill="#d9dee8"/><path d="M14 40 L4 50 L18 46 Z" fill="#a8141c"/><path d="M14 40 L30 22 L44 30 L40 46 L24 50 Z" fill="#e0262f"/><path d="M22 38 L36 28 L34 42 Z" fill="#a8141c"/><path d="M30 22 L38 10 L48 16 L44 30 Z" fill="#ff3b3f"/><path d="M48 16 L60 18 L46 22 Z" fill="#f6c344"/><circle cx="42" cy="17" r="2" fill="#1b1b2f" stroke="none"/><path d="M38 10 L36 3 L42 8" fill="#ff3b3f"/><path d="M30 49 L29 54 M36 47 L36 54"/></svg></div><div class="veil"></div>
+    <div class="inner">
+      <span class="tag">Play with friends</span>
+      <div class="word">Red Bird<span>Diaries</span></div>
+      <div class="sub">Bank credits, steal courses and graduate first. A campus card game for 2 to 5.</div>
+      <span class="enter">Start the Term</span>
     </div>
   </a>
   <a class="door right" href="/bside/" data-game="bside" aria-label="Play B-SIDE">
@@ -135,7 +169,7 @@
         e.preventDefault();
         var g = d.getAttribute('data-game');
         c.className = 'curtain on ' + g;
-        t.textContent = g === 'aspadas' ? 'The map is unrolled, and the cards are dealt' : 'Tuning in';
+        t.textContent = g === 'aspadas' ? 'The map is unrolled, and the cards are dealt' : g === 'redbird' ? 'Off to class!' : 'Tuning in';
         var href = d.getAttribute('href');
         setTimeout(function () { location.href = href; }, 420);
       });
