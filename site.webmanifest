@@ -1,15 +1,28 @@
 {
-  "name": "B-SIDE",
-  "short_name": "B-SIDE",
-  "description": "Name real songs to fight off an alien boss that only knows chart hits.",
-  "start_url": "/bside/",
+  "name": "Night Market",
+  "short_name": "Night Market",
+  "description": "Two games under one lantern: Aspadas, a strategy card game of the old islands, and B-SIDE, a song naming duel.",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#12141c",
-  "theme_color": "#12141c",
+  "background_color": "#0d0b1a",
+  "theme_color": "#0d0b1a",
   "icons": [
-    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "/assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

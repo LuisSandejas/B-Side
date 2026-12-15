@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="45%" r="55%">
+      <stop offset="0" stop-color="#ffcf6a" stop-opacity=".55"/>
+      <stop offset=".45" stop-color="#e0893a" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#e0893a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff0b8"/>
+      <stop offset=".55" stop-color="#f6c457"/>
+      <stop offset="1" stop-color="#d98c2b"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d1838"/>
+      <stop offset="1" stop-color="#0d0b1a"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#sky)"/>
+  <rect width="64" height="64" rx="14" fill="url(#glow)"/>
+  <circle cx="11" cy="12" r=".9" fill="#f3e6c4" opacity=".7"/>
+  <circle cx="53" cy="9" r=".7" fill="#f3e6c4" opacity=".6"/>
+  <circle cx="55" cy="40" r=".8" fill="#f3e6c4" opacity=".5"/>
+  <circle cx="8" cy="44" r=".6" fill="#f3e6c4" opacity=".5"/>
+  <path d="M32 0V10.5" stroke="#c9b27a" stroke-width="1.1" opacity=".8"/>
+  <path d="M29.5 45 C27 51 25 54 22.5 60" fill="none" stroke="#d8452f" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M34.5 45 C37 51 39 54 41.5 60" fill="none" stroke="#d8452f" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="32" cy="29" r="17.5" fill="none" stroke="url(#gold)" stroke-width="3.2"/>
+  <polygon points="32.00,14.00 35.70,23.90 46.27,24.36 37.99,30.95 40.82,41.14 32.00,35.30 23.18,41.14 26.01,30.95 17.73,24.36 28.30,23.90" fill="url(#gold)" stroke="#8a4b16" stroke-width="0.6" stroke-linejoin="round"/>
+  <circle cx="32" cy="29" r="3" fill="#d8452f"/>
+</svg>

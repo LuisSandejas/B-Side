@@ -5,9 +5,17 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0c0a0b">
-<title>Two Games · Aspadas and B-SIDE</title>
-<meta name="description" content="Two games under one roof. Aspadas, a strategy card game of the old islands, and B-SIDE, a song naming duel against an alien who only knows chart hits.">
-<link rel="icon" href="/favicon.ico" sizes="32x32">
+<title>Night Market · Aspadas and B-SIDE</title>
+<meta name="description" content="Night Market: two games under one lantern. Aspadas, a strategy card game of the old islands, and B-SIDE, a song naming duel against an alien who only knows chart hits.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="application-name" content="Night Market">
+<meta name="apple-mobile-web-app-title" content="Night Market">
+<meta property="og:site_name" content="Night Market">
+<meta property="og:title" content="Night Market · Aspadas and B-SIDE">
+<meta property="og:description" content="Two games under one lantern: a strategy card game of the old islands, and a song naming duel against an alien.">
 <link rel="preload" href="/assets/portal/uncial.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/pixelify-sans.woff2" as="font" type="font/woff2" crossorigin>
 <script>
@@ -68,7 +76,10 @@
   .left .tag { font: italic 400 15px "IM Fell English", Georgia, serif; letter-spacing: .04em; text-transform: none; opacity: .75; color: #e8d6ae; }
 
   .seam { position: fixed; top: 0; bottom: 0; left: 50%; width: 2px; transform: translateX(-1px); z-index: 4; pointer-events: none; display: none; }
-  .head { position: fixed; top: 18px; left: 0; right: 0; z-index: 5; text-align: center; pointer-events: none; font: 400 12px "Chakra Petch", sans-serif; letter-spacing: .4em; text-transform: uppercase; color: rgba(242,232,210,.55); }
+  .head { position: fixed; top: 16px; left: 0; right: 0; z-index: 5; display: flex; align-items: center; justify-content: center; gap: 12px; pointer-events: none; font: 400 12px "Chakra Petch", sans-serif; letter-spacing: .4em; text-transform: uppercase; color: rgba(242,232,210,.55); }
+  .head .mark { width: 26px; height: 26px; border-radius: 6px; filter: drop-shadow(0 0 10px rgba(255,190,90,.45)); }
+  .head b { font: 400 21px "IM Fell English SC", serif; letter-spacing: .08em; text-transform: none; color: #f3d48a; text-shadow: 0 0 18px rgba(255,190,90,.35), 0 1px 2px rgba(0,0,0,.8); }
+  .head span::before { content: ""; display: inline-block; width: 22px; height: 1px; margin: 0 14px 0 2px; vertical-align: middle; background: rgba(242,232,210,.35); }
 
   /* the doors part when a game is chosen */
   .curtain { position: fixed; inset: 0; z-index: 10; pointer-events: none; display: grid; place-items: center; opacity: 0; transition: opacity .45s ease; background: #0c0a0b; }
@@ -84,13 +95,16 @@
     .split:hover .door, .split .door:hover { flex-grow: 1; filter: none; }
     .inner { gap: 8px; padding: 18px; }
     .enter { margin-top: 4px; }
-    .head { top: auto; bottom: 50%; transform: translateY(50%); background: rgba(12,10,11,.85); padding: 6px 0; font-size: 10px; }
+    .head { top: auto; bottom: 50%; transform: translateY(50%); background: rgba(12,10,11,.88); padding: 6px 0; font-size: 10px; gap: 8px; }
+    .head .mark { width: 20px; height: 20px; }
+    .head b { font-size: 17px; }
+    .head span { display: none; }
   }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 </style>
 </head>
 <body>
-<div class="head">Two games · choose your door</div>
+<div class="head"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"> <defs> <radialGradient id="nm-glow" cx="50%" cy="47%" r="55%"> <stop offset="0" stop-color="#ffcf6a" stop-opacity=".55"/> <stop offset=".45" stop-color="#e0893a" stop-opacity=".18"/> <stop offset="1" stop-color="#e0893a" stop-opacity="0"/> </radialGradient> <linearGradient id="nm-gold" x1="0" y1="0" x2="0" y2="1"> <stop offset="0" stop-color="#fff0b8"/> <stop offset=".55" stop-color="#f6c457"/> <stop offset="1" stop-color="#d98c2b"/> </linearGradient> <linearGradient id="nm-sky" x1="0" y1="0" x2="0" y2="1"> <stop offset="0" stop-color="#1d1838"/> <stop offset="1" stop-color="#0d0b1a"/> </linearGradient> </defs> <rect width="64" height="64" rx="14" fill="url(#nm-sky)"/> <rect width="64" height="64" rx="14" fill="url(#nm-glow)"/> <path d="M28.5 45 L24 57" stroke="#e0503a" stroke-width="3.6" stroke-linecap="round"/> <path d="M35.5 45 L40 57" stroke="#e0503a" stroke-width="3.6" stroke-linecap="round"/> <circle cx="32" cy="30" r="19.0" fill="none" stroke="url(#nm-gold)" stroke-width="4.2"/> <polygon points="32.00,13.50 36.07,24.39 47.69,24.90 38.59,32.14 41.70,43.35 32.00,36.93 22.30,43.35 25.41,32.14 16.31,24.90 27.93,24.39" fill="url(#nm-gold)" stroke="#8a4b16" stroke-width="0" stroke-linejoin="round"/> <circle cx="32" cy="30" r="3.6" fill="#d8452f"/> </svg><b>Night Market</b><span>two games · choose your door</span></div>
 <main class="split">
   <a class="door left" href="/aspadas/" data-game="aspadas" aria-label="Play Aspadas">
     <div class="art"></div><div class="veil"></div>
