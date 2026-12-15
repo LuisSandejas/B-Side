@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://b-side-murex.vercel.app/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://b-side-murex.vercel.app/bside/</loc>
     <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://b-side-murex.vercel.app/aspadas/</loc>
+    <changefreq>weekly</changefreq>
   </url>
 </urlset>
