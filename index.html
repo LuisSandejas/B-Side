@@ -29,7 +29,8 @@
   @font-face { font-family: "Uncial Antiqua"; src: url("/assets/portal/uncial.woff2") format("woff2"); font-display: swap; }
   @font-face { font-family: "IM Fell English"; font-style: italic; src: url("/assets/portal/fell-italic.woff2") format("woff2"); font-display: swap; }
   @font-face { font-family: "IM Fell English SC"; src: url("/assets/portal/fell-sc.woff2") format("woff2"); font-display: swap; }
-  @font-face { font-family: "Lilita One"; src: url("/assets/portal/lilita.woff2") format("woff2"); font-display: swap; }
+  @font-face { font-family: "Barlow Condensed"; src: url("/assets/portal/barlow-condensed-600.woff2") format("woff2"); font-weight: 500 600; font-display: swap; }
+  @font-face { font-family: "Barlow Condensed"; src: url("/assets/portal/barlow-condensed-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
   @font-face { font-family: "Pixelify Sans"; src: url("/assets/fonts/pixelify-sans.woff2") format("woff2"); font-display: swap; }
   @font-face { font-family: "Chakra Petch"; font-weight: 400; src: url("/assets/fonts/chakra-petch-400.woff2") format("woff2"); font-display: swap; }
   @font-face { font-family: "Chakra Petch"; font-weight: 600; src: url("/assets/fonts/chakra-petch-600.woff2") format("woff2"); font-display: swap; }
@@ -72,21 +73,21 @@
   .right:hover .enter { background: #3fe0ff; box-shadow: 4px 4px 0 #1a5a6a; }
 
   /* Red Bird Diaries: the bay in the afternoon */
-  .mid { background: linear-gradient(#4aa6f2 0%, #9ad7ff 46%, #ffe2a8 58%, #2a8bd8 58.4%, #134d92 100%); }
-  .mid .art { inset: 0; display: grid; place-items: end center; }
-  .mid .art svg { width: min(78%, 360px); margin-bottom: 4%; filter: drop-shadow(0 10px 0 rgba(10,30,60,.35)); transition: transform 1.2s cubic-bezier(.22,1,.36,1); }
+  .mid { background: radial-gradient(ellipse 70% 40% at 50% 78%, rgba(201,162,74,.22), transparent 70%), linear-gradient(#08101d 0%, #0f1d35 62%, #0a1426 62.3%, #060c17 100%); }
+  .mid .art { inset: 0; display: grid; place-items: start center; padding-top: 10vh; }
+  .mid .art svg { height: min(24vh, 230px); width: auto; filter: drop-shadow(0 24px 30px rgba(0,0,0,.6)); transition: transform 1.2s cubic-bezier(.22,1,.36,1); }
   .mid:hover .art { transform: none; }
-  .mid:hover .art svg { transform: translateY(-10px) rotate(-3deg); }
-  .mid .veil { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 40%, transparent 40%, rgba(10,30,60,.45) 100%); }
-  .mid .inner { margin-bottom: 30vh; }
-  .mid .word { font: 400 clamp(42px, 5.4vw, 88px)/.92 "Lilita One", "Arial Rounded MT Bold", sans-serif; color: #e0262f; -webkit-text-stroke: 3px #1b1b2f; paint-order: stroke fill; text-shadow: 0 6px 0 #1b1b2f; }
-  .mid .word span { display: block; color: #fff; font-size: .78em; letter-spacing: .06em; }
-  .mid .sub { font: 700 clamp(15px, 1.4vw, 18px)/1.4 "Chakra Petch", "Trebuchet MS", sans-serif; color: #10243f; text-shadow: 0 1px 0 rgba(255,255,255,.6); }
-  .mid .tag { color: #10243f; opacity: .8; }
-  .mid .enter { font: 400 clamp(17px, 1.5vw, 20px) "Lilita One", sans-serif; letter-spacing: .04em; color: #fff; background: #e0262f; border: 3px solid #1b1b2f; box-shadow: 0 4px 0 #1b1b2f; border-radius: 14px; }
-  .mid:hover .enter { background: #f6c344; color: #1b1b2f; }
-  .curtain.redbird { background: #123a73; }
-  .curtain.redbird p { font: 400 20px "Lilita One", sans-serif; letter-spacing: .04em; text-transform: none; color: #fff; }
+  .mid:hover .art svg { transform: translateY(-8px); }
+  .mid .veil { position: absolute; inset: 0; background: linear-gradient(transparent 55%, rgba(4,8,16,.75)); }
+  .mid .inner { margin-bottom: 0; }
+  .mid .word { font: 700 clamp(40px, 4.6vw, 76px)/.9 "Barlow Condensed", "Arial Narrow", sans-serif; text-transform: uppercase; color: #fff; letter-spacing: .01em; }
+  .mid .word span { display: block; color: #e2333a; font-weight: 500; font-size: .66em; letter-spacing: .3em; margin-top: 6px; }
+  .mid .sub { font: 500 clamp(14px, 1.3vw, 17px)/1.45 "Barlow Condensed", "Trebuchet MS", sans-serif; letter-spacing: .02em; color: #c9cfdb; }
+  .mid .tag { color: #e6c878; }
+  .mid .enter { font: 600 clamp(15px, 1.3vw, 18px) "Barlow Condensed", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #fff; background: linear-gradient(#d42129, #a90f16); border: 1px solid #e2474d; border-radius: 10px; }
+  .mid:hover .enter { background: linear-gradient(#d8b862, #b38c34); color: #1d1708; border-color: #e9cf86; }
+  .curtain.redbird { background: #0a1322; }
+  .curtain.redbird p { font: 600 20px "Barlow Condensed", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #e6c878; }
   .curtain.redbird i { border-top-color: #e0262f; }
 
   .inner { position: relative; z-index: 2; text-align: center; padding: 24px; max-width: 34rem; display: grid; justify-items: center; gap: 14px; }
@@ -141,7 +142,7 @@
     </div>
   </a>
   <a class="door mid" href="/redbird/" data-game="redbird" aria-label="Play Red Bird Diaries">
-    <div class="art"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1b1b2f" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M22 54h20l-2 6H24z" fill="#d9dee8"/><path d="M14 40 L4 50 L18 46 Z" fill="#a8141c"/><path d="M14 40 L30 22 L44 30 L40 46 L24 50 Z" fill="#e0262f"/><path d="M22 38 L36 28 L34 42 Z" fill="#a8141c"/><path d="M30 22 L38 10 L48 16 L44 30 Z" fill="#ff3b3f"/><path d="M48 16 L60 18 L46 22 Z" fill="#f6c344"/><circle cx="42" cy="17" r="2" fill="#1b1b2f" stroke="none"/><path d="M38 10 L36 3 L42 8" fill="#ff3b3f"/><path d="M30 49 L29 54 M36 47 L36 54"/></svg></div><div class="veil"></div>
+    <div class="art"><svg viewBox="0 0 100 176" aria-hidden="true"><defs><linearGradient id="pr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8232b"/><stop offset=".6" stop-color="#c8141c"/><stop offset="1" stop-color="#9c0f15"/></linearGradient><linearGradient id="pb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8884a"/><stop offset="1" stop-color="#7a5528"/></linearGradient></defs><path d="M8 2 C 30 14 44 34 42 58 C 40 80 22 92 18 114 C 14 136 30 156 50 162 L 58 162 C 42 150 34 134 38 116 C 44 94 60 80 58 56 C 56 32 34 12 8 2 Z" fill="url(#pr)"/><path d="M50 162 C 76 162 94 146 97 116 C 98 108 97 102 95 98 C 92 122 80 142 60 146 C 56 147 53 146 51 144 Z" fill="url(#pr)"/><path d="M44 162 L 58 102 L 64 162 Z" fill="#7d0b10"/><path d="M60 140 L 72 112 L 66 156 Z" fill="#e5336f"/><rect x="22" y="162" width="62" height="10" rx="1.5" fill="url(#pb)"/></svg></div><div class="veil"></div>
     <div class="inner">
       <span class="tag">Play with friends</span>
       <div class="word">Red Bird<span>Diaries</span></div>
@@ -169,7 +170,7 @@
         e.preventDefault();
         var g = d.getAttribute('data-game');
         c.className = 'curtain on ' + g;
-        t.textContent = g === 'aspadas' ? 'The map is unrolled, and the cards are dealt' : g === 'redbird' ? 'Off to class!' : 'Tuning in';
+        t.textContent = g === 'aspadas' ? 'The map is unrolled, and the cards are dealt' : g === 'redbird' ? 'The term begins' : 'Tuning in';
         var href = d.getAttribute('href');
         setTimeout(function () { location.href = href; }, 420);
       });

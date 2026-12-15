@@ -552,6 +552,8 @@ ol.coach b{color:var(--ink)}
 .dist canvas{width:100%;height:auto;display:block}
 .dist-txt{font-size:14.5px;color:var(--muted)}
 .dist-txt b{color:var(--gold);font-size:17px}
+.nm-back{position:fixed;top:max(12px,env(safe-area-inset-top));left:max(12px,env(safe-area-inset-left));z-index:40;font:600 13px/1 var(--f-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:9px 13px;border:1px solid var(--line);border-radius:8px;background:rgba(16,15,26,.7)}
+.nm-back:hover,.nm-back:focus-visible{color:var(--ink);border-color:var(--amber)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:1ms!important;animation-iteration-count:1!important}}
 </style>
 </head>
@@ -576,6 +578,7 @@ ol.coach b{color:var(--ink)}
 </div>
 
 <section class="tscreen" id="startScreen" hidden aria-label="B-SIDE main menu">
+  <a class="nm-back" href="/" aria-label="Back to Night Market">&larr; Night Market</a>
   <div class="title-col">
     <h1 class="logo">B<span>-</span>SIDE</h1>
     <p class="title-tag">Name real songs. Fight the charts.</p>
@@ -2534,7 +2537,7 @@ function showModMenu(){const nav=$('#modMenu');nav.innerHTML='';
   $('#mainMenu').hidden=true;nav.hidden=false;(nav.querySelector('.mi.on')||nav.firstChild).focus({preventScroll:true});}
 function closeModMenu(){uiSfx(sfxBack);$('#modMenu').hidden=true;$('#mainMenu').hidden=false;$('#freeBtn').focus({preventScroll:true});}
 $('#pressStart').addEventListener('click',openMenu);
-$('#startScreen').addEventListener('pointerdown',e=>{if(!menuOpen&&!e.target.closest('.today'))openMenu();});
+$('#startScreen').addEventListener('pointerdown',e=>{if(!menuOpen&&!e.target.closest('.today,.nm-back'))openMenu();});
 function openSheet(id){uiSfx(sfxSelect);renderTitle();$(id).hidden=false;const x=$(id).querySelector('[data-close]');x&&x.focus();}
 function closeSheets(){['#howModal','#profileModal','#creatorModal','#vsModal'].forEach(id=>$(id).hidden=true);}
 $('#howBtn').addEventListener('click',()=>openSheet('#howModal'));$('#creatorBtn').addEventListener('click',()=>openSheet('#creatorModal'));
@@ -2549,7 +2552,7 @@ $('#suggestForm').addEventListener('submit',async e=>{e.preventDefault();const m
 document.querySelectorAll('.sheet').forEach(m=>{m.addEventListener('click',e=>{if(e.target===m||e.target.closest('[data-close]')){m.hidden=true;uiSfx(sfxBack);}});});
 document.addEventListener('mouseover',e=>{const b=e.target.closest&&e.target.closest('.mi');if(b&&b!==lastHover){lastHover=b;uiSfx(sfxBlip);}});
 document.addEventListener('focusin',e=>{const b=e.target.closest&&e.target.closest('.mi');if(b&&b!==lastHover){lastHover=b;uiSfx(sfxBlip);}});
-document.addEventListener('keydown',e=>{if(screen!=='start'||e.metaKey||e.ctrlKey||e.altKey)return;
+document.addEventListener('keydown',e=>{if(screen!=='start'||e.metaKey||e.ctrlKey||e.altKey||(e.target.closest&&e.target.closest('.nm-back')))return;
   const sheetOpen=['#howModal','#profileModal','#vsModal'].some(id=>!$(id).hidden);
   if(sheetOpen){if(e.key==='Escape'){closeSheets();uiSfx(sfxBack);}return;}
   if(!menuOpen){if($('#splash').classList.contains('out')){e.preventDefault();openMenu();}return;}
